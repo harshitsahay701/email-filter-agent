@@ -1,0 +1,30 @@
+# Secrets & tokens
+.env
+token.json
+credentials.json
+
+# Database
+emails.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+outputs/

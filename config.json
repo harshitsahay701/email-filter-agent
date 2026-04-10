@@ -1,0 +1,50 @@
+{
+  "keep_keywords": [
+    "job", "internship", "opportunity", "hiring", "position", "career",
+    "offer letter", "interview", "recruitment", "apply", "application",
+    "resume", "shortlisted", "selected", "placement", "openings",
+    "fellowship", "scholarship", "hackathon", "competition", "grant"
+  ],
+  "filter_out_keywords": [
+    "sale", "discount", "promo", "unsubscribe", "limited time",
+    "buy now", "coupon", "deal", "offer expires", "free trial",
+    "subscribe", "advertisement", "sponsored", "cashback", "clearance",
+    "shop now", "order now", "exclusive deal"
+  ],
+  "keep_senders": [],
+  "filter_out_senders": [],
+  "categories": {
+    "jobs": {
+      "label": "🎯 Jobs & Internships",
+      "priority": "high",
+      "keywords": ["job", "internship", "hiring", "position", "career", "recruitment", "placement", "openings", "offer letter", "resume", "shortlisted", "selected", "apply", "application"]
+    },
+    "opportunities": {
+      "label": "🚀 Opportunities",
+      "priority": "high",
+      "keywords": ["opportunity", "fellowship", "scholarship", "hackathon", "competition", "grant", "conference", "workshop"]
+    },
+    "important": {
+      "label": "⭐ Important",
+      "priority": "medium",
+      "keywords": []
+    },
+    "sales": {
+      "label": "🛒 Sales/Promo",
+      "priority": "low",
+      "keywords": ["sale", "discount", "promo", "coupon", "deal", "cashback", "clearance", "shop now", "buy now"]
+    },
+    "newsletter": {
+      "label": "📰 Newsletter",
+      "priority": "low",
+      "keywords": ["newsletter", "digest", "weekly update", "monthly update"]
+    },
+    "other": {
+      "label": "📧 Other",
+      "priority": "medium",
+      "keywords": []
+    }
+  },
+  "max_emails_per_fetch": 50,
+  "days_lookback": 1
+}
